@@ -1,0 +1,31 @@
+udi,maquina,tipo,temperatura_ar,temperatura_processo,rotacao,torque,desgaste,falha,categoria,motivo_selecao
+138,L47317,L,298.7,308.6,1297,55.3,148,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+181,L47360,L,298.2,308.3,1475,49.9,47,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+183,M15042,M,298.1,308.2,1342,48.1,54,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+195,M15054,M,298.2,308.5,2678,10.7,86,1,dificil,classe minoritaria de falha; todos os positivos disponiveis incluidos
+227,L47406,L,298.3,308.4,1329,49.2,166,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+265,L47444,L,298.1,308.2,1390,47.5,33,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+266,L47445,L,298.0,308.1,1454,37.1,35,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+301,L47480,L,297.8,308.4,1622,38.3,134,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+328,L47507,L,297.7,308.5,1373,56.7,203,1,dificil,classe minoritaria de falha; todos os positivos disponiveis incluidos
+593,H30006,H,297.5,309.5,1668,27.9,240,0,estranho,extremo de desgaste ou torque entre negativos; valor original preservado
+595,H30008,H,297.6,309.6,1278,50.4,2,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+599,L47778,L,297.7,309.6,1480,47.9,18,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+639,L47818,L,298.0,309.6,1536,37.3,120,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+657,M15516,M,297.7,309.1,1732,28.1,167,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+692,L47871,L,297.7,309.1,1563,39.3,56,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+707,M15566,M,297.8,309.0,1434,43.3,96,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+791,L47970,L,296.8,307.9,1420,45.4,70,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+903,L48082,L,295.6,306.1,1383,48.7,147,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+926,H30339,H,295.6,306.1,1623,30.9,210,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+965,L48144,L,295.7,306.5,1737,26.2,97,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+1065,M15924,M,296.8,307.9,1409,44.3,145,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+1069,L48248,L,296.8,307.8,1394,47.7,155,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+1088,H30501,H,296.9,307.8,1549,35.8,206,1,dificil,classe minoritaria de falha; todos os positivos disponiveis incluidos
+1106,M15965,M,296.6,307.5,1734,27.0,50,0,rotineiro,negativo selecionado por UDI crescente; nao garante facilidade para qualquer modelo
+3502,H32915,H,301.9,311.0,1291,63.6,137,0,estranho,extremo de desgaste ou torque entre negativos; valor original preservado
+3944,L51123,L,302.3,311.4,1333,66.7,205,1,dificil,classe minoritaria de falha; todos os positivos disponiveis incluidos
+4208,M19067,M,302.3,310.9,1710,30.4,218,1,dificil,classe minoritaria de falha; todos os positivos disponiveis incluidos
+4597,L51776,L,303.0,311.2,1361,47.6,106,1,dificil,classe minoritaria de falha; todos os positivos disponiveis incluidos
+6498,L53677,L,300.8,309.9,1312,65.3,192,1,dificil,classe minoritaria de falha; todos os positivos disponiveis incluidos
+8358,L55537,L,298.5,309.5,1385,46.3,203,1,dificil,classe minoritaria de falha; todos os positivos disponiveis incluidos
